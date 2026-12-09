@@ -1,10 +1,12 @@
+package day11;
+
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.List;
 
 public class Main {
     public static void main(String[] args) throws Exception {
-        Path inputPath = Path.of(args.length > 0 ? args[0] : "input.txt");
+        Path inputPath = Path.of("day11", "input.txt");
         List<String> input = Files.readAllLines(inputPath);
         solve(input);
     }
