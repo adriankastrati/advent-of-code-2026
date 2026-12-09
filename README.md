@@ -10,8 +10,9 @@ From the folder for the day you want to run:
 ```sh
 cd day01
 javac Main.java
-java Main < input.txt
+java Main            # reads input.txt
+java Main other.txt  # or pass a path
 ```
 
 Add your puzzle input as `input.txt` in that day's folder. The starter reads
-input from standard input; implement the solution in `Main.solve`.
+the lines of that file (or the path given as the first argument); implement the solution in `Main.solve`.

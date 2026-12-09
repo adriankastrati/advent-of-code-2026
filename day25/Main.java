@@ -1,17 +1,11 @@
-import java.io.BufferedReader;
-import java.io.InputStreamReader;
-import java.util.ArrayList;
+import java.nio.file.Files;
+import java.nio.file.Path;
 import java.util.List;
 
 public class Main {
     public static void main(String[] args) throws Exception {
-        List<String> input = new ArrayList<>();
-        try (BufferedReader reader = new BufferedReader(new InputStreamReader(System.in))) {
-            String line;
-            while ((line = reader.readLine()) != null) {
-                input.add(line);
-            }
-        }
+        Path inputPath = Path.of(args.length > 0 ? args[0] : "input.txt");
+        List<String> input = Files.readAllLines(inputPath);
         solve(input);
     }
 
